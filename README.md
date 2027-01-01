@@ -33,10 +33,23 @@
 
 <h3>2027: AI that leaves the screen</h3>
 
+<div align="center">
+
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/roadmap-dark.svg">
-<img src="assets/roadmap-light.svg" width="100%" alt="Jan – Mar: Sensors. Read the real world. Apr – Jun: Edge AI. Run AI on a small device. Jul – Sep: Sim to real. Train in the twin, drive for real. Oct – Dec: Field trials. Test it with real people.">
+<img src="assets/roadmap-light.svg" width="580" alt="Jan – Mar: Sensors. Read the real world. Apr – Jun: Edge AI. Run AI on a small device. Jul – Sep: Sim to real. Train in the twin, drive for real. Oct – Dec: Field trials. Test it with real people.">
 </picture>
+
+</div>
+
+<h3>My year as a city</h3>
+
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sinaKGT/sinaKGT/live/city-dark.svg">
+<img src="https://raw.githubusercontent.com/sinaKGT/sinaKGT/live/city-light.svg" width="100%" alt="A small city: every house is a day of my year on GitHub">
+</picture>
+
+<sub>Live: every house is one day. The busier my week, the more cars.</sub>
 
 <h3>What I build with</h3>
 

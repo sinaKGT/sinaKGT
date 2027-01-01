@@ -1,0 +1,22 @@
+# Draws "My year as a city" again four times a day and puts it on the branch "live".
+# It reads only the public page, and it can write only to this repository.
+name: city
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: node city.mjs live
+      - run: |
+          cd live
+          git init -q -b live
+          git add .
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -q -m 'The city of today'
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" live
