@@ -43,7 +43,7 @@
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/roadmap-dark.svg">
-<img src="assets/roadmap-light.svg" width="580" alt="Jan – Mar: Sensors. Read the real world. Apr – Jun: Edge AI. Run AI on a small device. Jul – Sep: Sim to real. Train in the twin, drive for real. Oct – Dec: Field trials. Test it with real people.">
+<img src="assets/roadmap-light.svg" width="580" alt="Jan – Mar: Immersive Technology. Step inside the twin. Apr – Jun: Physical AI. AI that moves and acts. Jul – Sep: Local Agentic AI. Agents on my own PC. Oct – Dec: AI Safety and Trust. AI that people can rely on.">
 </picture>
 
 </div>
