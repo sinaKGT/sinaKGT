@@ -5,15 +5,21 @@
 
 <h3 align="center">Projects</h3>
 
+<p align="center"><sub>Click a card to read about it.</sub></p>
+
 <p align="center">
-<img src="assets/twinsight.webp" width="49%" alt="TwinSight">
-<img src="assets/mira.webp" width="49%" alt="Mira">
-<img src="assets/auriga.webp" width="49%" alt="Auriga">
-<img src="assets/rota.webp" width="49%" alt="Rota">
-<img src="assets/campus.webp" width="49%" alt="NTU Clifton Campus">
-<img src="assets/newton.webp" width="49%" alt="Newton">
+<a href="projects/twinsight.md"><img src="assets/twinsight.webp" width="49%" alt="TwinSight"></a>
+<a href="projects/mira.md"><img src="assets/mira.webp" width="49%" alt="Mira"></a>
+<a href="projects/auriga.md"><img src="assets/auriga.webp" width="49%" alt="Auriga"></a>
+<a href="projects/rota.md"><img src="assets/rota.webp" width="49%" alt="Rota"></a>
+<a href="projects/campus.md"><img src="assets/campus.webp" width="49%" alt="NTU Clifton Campus"></a>
+<a href="projects/newton.md"><img src="assets/newton.webp" width="49%" alt="Newton"></a>
+<a href="projects/datahub.md"><img src="assets/datahub.webp" width="49%" alt="DataHub"></a>
+<a href="projects/datapulse.md"><img src="assets/datapulse.webp" width="49%" alt="DataPulse"></a>
 <a href="https://github.com/sinaKGT/Mindboard"><img src="assets/mindboard.webp" width="49%" alt="Mindboard"></a>
 <a href="https://github.com/sinaKGT/Moot"><img src="assets/moot.webp" width="49%" alt="Moot"></a>
+<a href="https://github.com/sinaKGT/CLARA"><img src="assets/clara.webp" width="49%" alt="CLARA"></a>
+<a href="https://github.com/sinaKGT/GraphRAG"><img src="assets/graphrag.webp" width="49%" alt="GraphRAG"></a>
 </p>
 
 <h3 align="center">Skills I made for Claude</h3>
